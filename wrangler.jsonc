@@ -6,8 +6,8 @@
         "python_workers_314"
     ],
     "assets": {
-        "directory": "./public",
+        "directory": "./Static",
         "binding": "ASSETS",
-        "run_worker_first": ["/", "/blog", "/blog/*", "/resume", "/resume/*", "/api/*"]
+        "run_worker_first": ["/", "/health"]
     }
 }
