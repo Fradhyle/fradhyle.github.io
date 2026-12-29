@@ -1,0 +1,13 @@
+[project]
+name = "portfolio"
+version = "0.1.0"
+description = "Cloudflare Python Workers FastAPI entrypoint for fradhyle.github.io"
+requires-python = "3.14"
+dependencies = [
+    "fastapi",
+]
+
+[dependency-groups]
+dev = [
+    "workers-py",
+]
