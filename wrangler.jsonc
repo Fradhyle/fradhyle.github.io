@@ -3,7 +3,7 @@
     "main": "src/entry.py",
     "compatibility_date": "2026-12-29",
     "compatility_flags": [
-        "python_workers"
+        "python_workers_314"
     ],
     "assets": {
         "directory": "./public",
